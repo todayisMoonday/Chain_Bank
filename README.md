@@ -1,5 +1,20 @@
-<img width="931" height="803" alt="1" src="https://github.com/user-attachments/assets/a29b8385-340c-4fa7-b5ca-88e0d11d2479" />
-<img width="932" height="531" alt="2" src="https://github.com/user-attachments/assets/b9e05e0b-d70d-4c3b-9bae-a3c59dc1373d" />
+# 🔗 Chain Bank
+
+![FastAPI](https://img.shields.io/badge/FastAPI-0.109-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-19.1-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Hyperledger Fabric](https://img.shields.io/badge/Hyperledger%20Fabric-2.5-2F3134?style=flat-square&logo=hyperledger&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/scikit--learn-1.3-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16.0-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+
+**Chain Bank**는 머신러닝을 활용한 **맞춤형 예적금 상품 추천** 서비스와, Hyperledger Fabric 블록체인 기술을 도입한 **거래 내역 무결성 검증** 시스템을 결합한 차세대 금융 플랫폼입니다.
+
+사용자의 자산 목표와 성향을 분석하여 최적의 금융 상품을 추천하며, 중요 거래 데이터의 해시값(Merkle Root)을 블록체인에 기록함으로써 데이터 위변조를 원천 차단합니다.
+
+---
+
+## 🏗 System Architecture
+
+시스템은 크게 사용자 인터페이스(Frontend), API 및 ML/블록체인 로직을 담당하는 서버(Backend), 그리고 데이터 저장소(DB, Blockchain)로 구성됩니다.
 
 # 💰 금융상품 추천 시스템
 

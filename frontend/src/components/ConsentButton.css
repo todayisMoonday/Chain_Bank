@@ -1,0 +1,59 @@
+.consent-container {
+  background: white;
+  border-radius: 1rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+}
+
+.consent-description {
+  color: #666;
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.consent-button {
+  width: 100%;
+  padding: 1rem;
+  background: linear-gradient(135deg, #43a047 0%, #2e7d32 100%);
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(67, 160, 71, 0.3);
+}
+
+.consent-button:hover:not(:disabled) {
+  background: linear-gradient(135deg, #2e7d32 0%, #1b5e20 100%);
+  box-shadow: 0 6px 16px rgba(67, 160, 71, 0.4);
+  transform: translateY(-2px);
+}
+
+.consent-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.consent-button.consent-completed {
+  background: #e8f5e9;
+  color: #2e7d32;
+  border: 2px solid #43a047;
+}
+
+.consent-completed-text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-weight: 700;
+}
+
+/* 반응형 디자인 */
+@media (max-width: 768px) {
+  .consent-container {
+    padding: 1.5rem;
+  }
+}

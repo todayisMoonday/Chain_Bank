@@ -1,0 +1,53 @@
+/* frontend/src/components/VerificationDemo.css (신규 파일) */
+.verification-container {
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  padding: 20px;
+  margin-top: 20px;
+  border: 1px solid #eee;
+}
+
+.verify-button {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+.verify-button:hover {
+  background-color: #0056b3;
+}
+.verify-button:disabled {
+  background-color: #ccc;
+}
+
+.result-box {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 5px;
+  word-break: break-all;
+}
+.result-box.verified {
+  background-color: #e6f7ec;
+  border: 1px solid #b7ebc9;
+  color: #0f5132;
+}
+.result-box.tampered {
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+  color: #721c24;
+}
+.result-box.error {
+  background-color: #fff3cd;
+  border: 1px solid #ffeeba;
+  color: #664d03;
+}
+.hash-comparison p {
+  font-size: 0.9em;
+  margin: 5px 0;
+}

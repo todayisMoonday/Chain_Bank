@@ -1,3 +1,6 @@
+<img width="931" height="803" alt="1" src="https://github.com/user-attachments/assets/a29b8385-340c-4fa7-b5ca-88e0d11d2479" />
+<img width="932" height="531" alt="2" src="https://github.com/user-attachments/assets/b9e05e0b-d70d-4c3b-9bae-a3c59dc1373d" />
+
 # 💰 금융상품 추천 시스템
 
 사용자의 기본 정보를 입력받아 적합한 **예적금 금융상품**을 추천하는 시스템입니다.  

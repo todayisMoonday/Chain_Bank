@@ -6,7 +6,7 @@
 ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-1.3-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16.0-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
-**Chain Bank**는 머신러닝을 활용한 **맞춤형 예적금 상품 추천** 서비스와, Hyperledger Fabric 블록체인 기술을 도입한 **거래 내역 무결성 검증** 시스템을 결합한 차세대 금융 플랫폼입니다.
+**Chain Bank**는 머신러닝을 활용한 **맞춤형 예적금 상품 추천** 서비스와 Hyperledger Fabric 블록체인 기술을 도입한 **거래 내역 무결성 검증** 시스템을 결합한 차세대 금융 플랫폼입니다.
 
 사용자의 자산 목표와 성향을 분석하여 최적의 금융 상품을 추천하며, 중요 거래 데이터의 해시값(Merkle Root)을 블록체인에 기록함으로써 데이터 위변조를 원천 차단합니다.
 
@@ -19,7 +19,7 @@
 # 💰 금융상품 추천 시스템
 
 사용자의 기본 정보를 입력받아 적합한 **예적금 금융상품**을 추천하는 시스템입니다.  
-사용자의 거래내역 동의 여부에 따라 데이터를 DB에 저장하고, 머신러닝 모델을 활용하여 개인 맞춤형 추천을 제공합니다.  
+사용자의 거래내역 동의 여부에 따라 데이터를 DB에 저장하고 머신러닝 모델을 활용하여 개인 맞춤형 추천을 제공합니다.  
 
 ---
 
@@ -137,7 +137,7 @@
 1. 사용자가 **프론트엔드(UserForm)** 에서 정보를 입력  
 2. **백엔드(recommend.py)** → 모델 불러오기 → 추천 결과 생성  
 3. 추천 결과를 **프론트엔드 화면**에 표시  
-4. 사용자가 거래내역 동의 시, **users.py** 를 통해 DB에 저장하고 블록체인에 머클 트리를 저장
+4. 사용자가 거래내역 동의 시 **users.py** 를 통해 DB에 저장하고 블록체인에 머클 트리를 저장
 
 ---
 
